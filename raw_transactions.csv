@@ -1,0 +1,337 @@
+date,description,amount,type,payment_mode
+2026-09-06,DMart,1715.15,Debit,UPI
+2026-07-29,Blinkit,407.97,Debit,Card
+11/08/2026,Dominos Pizza,541.31,Debit,UPI
+2026-06-13,Flipkart,117.13,Debit,Card
+2026-11-28,BigBasket,804.63,Debit,UPI
+2026-10-02,Flipkart,1462.67,Debit,UPI
+01/09/2026,Salary Credit,95000.0,Credit,NetBanking
+2026-07-19,Dominos Pizza,351.88,Debit,NetBanking
+2026-11-18,Uber,115.77,Debit,UPI
+2026-09-05,Netflix,649.0,Debit,Card
+2026-06-19,Petrol Pump,1333.96,Debit,Card
+2026-07-15,Airtel Broadband,999.0,Debit,UPI
+2026-08-13,Flipkart,2032.88,Debit,UPI
+2026-06-18,Electricity Bill,1064.0,Debit,UPI
+2026-07-16,Petrol Pump,1601.22,Debit,Card
+2026-07-21,Car Loan EMI,8500.0,Debit,UPI
+2026-07-26,DMart,1366.81,Debit,UPI
+2026-06-01,Salary Credit,95000.0,Credit,UPI
+2026-09-16,Cafe Coffee Day,176.9,Debit,Card
+2026-07-13,Swiggy,30.0,Debit,UPI
+2026-10-02,House Rent,15000.0,Debit,UPI
+2026-08-22,Swiggy,349.54,Debit,NetBanking
+2026-10-18,Ola,127.99,Debit,UPI
+2026-11-18,Ola,227.56,Debit,Card
+2026-07-13,Swiggy,260.87,Debit,Cash
+2026-06-13,Ola,189.86,Debit,UPI
+2026-11-15,Uber,356.9,Debit,UPI
+2026-08-30,BigBasket,797.16,Debit,UPI
+2026-11-07,Amazon,424.67,Debit,UPI
+2026-09-21,Flipkart,30.0,Debit,UPI
+2026-08-16,Dominos Pizza,326.66,Debit,UPI
+2026-06-22,Myntra,1904.1,Debit,Cash
+2026-08-01,Uber,85.54,Debit,UPI
+2026-11-07,Amazon,1710.14,Debit,UPI
+2026-10-02,DMart,2526.34,Debit,UPI
+2026-10-09,BigBasket,849.92,Debit,Card
+2026-07-05,Spotify,119.0,Debit,UPI
+2026-06-02,House Rent,15000.0,Debit,NetBanking
+2026-11-03,Metro Card,504.42,Debit,UPI
+2026-10-10,Cafe Coffee Day,339.87,Debit,Card
+2026-09-03,DMart,2468.62,Debit,UPI
+2026-11-11,Ola,222.62,Debit,UPI
+2026-09-24,DMart,1881.46,Debit,UPI
+2026-09-29,Dominos Pizza,421.51,Debit,UPI
+2026-10-05,Swiggy,46.96,Debit,Card
+2026-08-28,Swiggy,Rs. 234.27,Debit,UPI
+2026-07-30,Petrol Pump,2044.23,Debit,Card
+2026-11-03,Apollo Pharmacy,539.13,Debit,Card
+2026-11-21,Petrol Pump,1196.3,Debit,UPI
+2026-08-02,Apollo Pharmacy,524.41,Debit,Card
+2026-10-01,Salary Credit,95000.0,Credit,UPI
+2026-09-19,Uber,350.02,Debit,Cash
+2026-11-22,Apollo Pharmacy,470.6,Debit,UPI
+2026-08-02,BigBasket,788.43,Debit,UPI
+2026-06-07,Myntra,1022.86,Debit,UPI
+2026-09-21,Zomato,,Debit,UPI
+2026-09-06,Petrol Pump,1399.68,Debit,UPI
+2026-08-02,Petrol Pump,430.0,Debit,UPI
+2026-10-07,BookMyShow,569.32,Debit,Card
+2026-08-27,Swiggy,346.43,Debit,UPI
+2026-08-17,Uber,Rs. 492.77,Debit,UPI
+2026-08-02,Uber,277.65,Debit,Card
+2026-08-05,Netflix,649.0,Debit,Card
+2026-11-29,Apollo Pharmacy,724.14,Debit,UPI
+2026-09-13,Ola,350.95,Debit,UPI
+2026-08-23,Dominos Pizza,613.38,Debit,Card
+2026-07-14,Myntra,1621.44,Debit,NetBanking
+2026-07-11,Swiggy,85.82,Debit,Card
+2026-06-29,Uber,291.35,Debit,UPI
+2026-09-12,Petrol Pump,1400.5,Debit,Cash
+2026-08-10,Gym Membership,1500.0,Debit,Cash
+2026-11-28,Myntra,283.44,Debit,UPI
+2026-06-04,Zomato,483.38,Debit,UPI
+2026-06-13,Dominos Pizza,320.13,Debit,Card
+2026-07-11,Blinkit,565.94,Debit,UPI
+2026-07-11,Apollo Pharmacy,665.81,Debit,Cash
+2026-11-09,Blinkit,327.81,Debit,Card
+2026-08-30,Apollo Pharmacy,156.94,Debit,UPI
+2026-06-22,Zomato,426.05,Debit,UPI
+2026-09-19,BookMyShow,477.8,Debit,UPI
+2026-08-02,House Rent,15000.0,Debit,Card
+2026-09-09,DMart,504.59,Debit,UPI
+2026-08-31,Dominos Pizza,460.41,Debit,Card
+2026-08-31,Ola,251.39,Debit,UPI
+2026-06-20,Flipkart,112.67,Debit,Card
+2026-07-19,Ola,205.36,Debit,UPI
+27/09/2026,BigBasket,767.8,Debit,Card
+2026-07-19,Flipkart,1070.92,Debit,UPI
+2026-10-03,DMart,634.66,Debit,UPI
+2026-10-27,BookMyShow,829.07,Debit,Card
+2026-08-22,BigBasket,820.25,Debit,NetBanking
+2026-11-14,Apollo Pharmacy,1028.25,Debit,Card
+2026-09-05,BigBasket,1219.16,Debit,Card
+20/07/2026,BigBasket,636.94,Debit,Card
+2026-08-11,Petrol Pump,1324.17,Debit,Cash
+2026-11-23,Zomato,253.24,Debit,UPI
+2026-09-19,Cafe Coffee Day,279.15,Debit,Cash
+2026-09-17,BigBasket,974.3,Debit,Card
+2026-10-16,Dominos Pizza,533.78,Debit,UPI
+2026-10-08,BIGBASKET  ,1004.81,Debit,NetBanking
+2026-07-14,Swiggy,90.83,Debit,UPI
+2026-10-31,Myntra,704.11,Debit,UPI
+2026-07-04,Flipkart,1746.22,Debit,UPI
+2026-06-03,BookMyShow,919.61,Debit,UPI
+2026-07-01,DMart,1093.53,Debit,UPI
+2026-09-06,Ola,204.66,Debit,Card
+2026-08-21,Zomato,,Debit,UPI
+2026-08-21,Amazon,1606.29,Debit,Card
+2026-10-04,Metro Card,413.1,Debit,UPI
+2026-11-24,Uber,270.26,Debit,UPI
+2026-08-16,Blinkit,526.66,Debit,NetBanking
+2026-07-31,Swiggy,281.34,Debit,UPI
+2026-10-14,Swiggy,220.59,Debit,UPI
+2026-11-11,Blinkit,120.72,Debit,UPI
+2026-07-20,Flipkart,332.95,Debit,UPI
+2026-06-04,Ola,181.45,Debit,NetBanking
+2026-07-18,Electricity Bill,1757.0,Debit,Card
+2026-09-09,Myntra,2554.7,Debit,UPI
+2026-09-18,Blinkit,Rs. 499.40,Debit,UPI
+2026-10-10,Blinkit,447.11,Debit,UPI
+2026-08-19,Petrol Pump,1282.88,Debit,UPI
+2026-06-19,Apollo Pharmacy,744.22,Debit,Card
+2026-11-21,Car Loan EMI,8500.0,Debit,UPI
+2026-10-08,BookMyShow,908.95,Debit,UPI
+2026-09-20,Uber,170.03,Debit,Card
+2026-09-12,Flipkart,2590.81,Debit,NetBanking
+2026-06-29,Apollo Pharmacy,158.76,Debit,Card
+2026-06-03,Apollo Pharmacy,710.63,Debit,UPI
+2026-06-03,BookMyShow,919.61,Debit,UPI
+2026-08-28,DMart,979.73,Debit,UPI
+2026-07-31,Uber,148.76,Debit,UPI
+2026-07-18,Swiggy,475.22,Debit,Card
+2026-09-02,House Rent,15000.0,Debit,UPI
+2026-10-20,BigBasket,984.78,Debit,Card
+2026-07-05,Flipkart,1300.7,Debit,Card
+2026-10-12,DMart,339.82,Debit,Card
+2026-11-18,Electricity Bill,1757.0,Debit,NetBanking
+2026-10-21,Petrol Pump,1334.34,Debit,UPI
+2026-11-21,Dominos Pizza,434.49,Debit,NetBanking
+2026-09-05,Spotify,119.0,Debit,UPI
+2026-11-27,Flipkart,2355.58,Debit,UPI
+2026-07-08,Blinkit,393.89,Debit,UPI
+2026-11-15,Amazon,4260.97,Debit,UPI
+2026-11-29,Ola,226.81,Debit,UPI
+2026-09-24,Flipkart,1172.41,Debit,Card
+2026-09-17,DMart,1086.89,Debit,UPI
+2026-06-16,DMart,"Rs. 1,345.33",Debit,UPI
+2026-08-18,Myntra,723.85,Debit,UPI
+2026-07-14,Flipkart,1465.88,Debit,Card
+2026-11-24,BigBasket,439.31,Debit,NetBanking
+2026-11-02,House Rent,15000.0,Debit,UPI
+2026-06-22,ZOMATO  ,249.15,Debit,Card
+2026-09-12,Cafe Coffee Day,350.31,Debit,UPI
+2026-08-14,Amazon,48999.0,Debit,UPI
+2026-08-11,Amazon,1680.81,Debit,Card
+2026-09-21,Car Loan EMI,8500.0,Debit,Cash
+2026-09-29,BookMyShow,622.38,Debit,UPI
+2026-09-02,Dominos Pizza,211.56,Debit,UPI
+2026-08-06,BookMyShow,525.64,Debit,NetBanking
+2026-06-05,Spotify,119.0,Debit,UPI
+2026-06-24,Amazon,478.85,Debit,UPI
+2026-07-25,Dominos Pizza,429.93,Debit,UPI
+2026-10-05,Spotify,119.0,Debit,UPI
+2026-10-03,Unknown Merchant XYZ,27500.0,Debit,UPI
+2026-09-06,DMart,1715.15,Debit,UPI
+2026-09-27,Swiggy,200.6,Debit,NetBanking
+2026-11-15,Airtel Broadband,999.0,Debit,NetBanking
+2026-08-21,Amazon,1606.29,Debit,Card
+2026-07-01,Salary Credit,95000.0,Credit,UPI
+2026-06-08,Ola,230.5,Debit,UPI
+2026-08-04,Blinkit,,Debit,UPI
+2026-09-19,BigBasket,,Debit,UPI
+2026-09-18,Electricity Bill,1333.0,Debit,UPI
+2026-08-11,Metro Card,270.87,Debit,Card
+2026-10-29,Metro Card,544.25,Debit,UPI
+2026-07-02,Blinkit,423.56,Debit,Card
+2026-07-17,Metro Card,391.56,Debit,UPI
+2026-11-20,Cafe Coffee Day,242.31,Debit,UPI
+2026-06-13,Swiggy,429.39,Debit,Cash
+2026-10-18,Uber,224.9,Debit,UPI
+2026-09-27,Apollo Pharmacy,1035.35,Debit,Card
+2026-06-13,Metro Card,558.62,Debit,UPI
+2026-06-07,Petrol Pump,1395.18,Debit,UPI
+2026-11-15,Blinkit,527.69,Debit,UPI
+2026-08-06,Cafe Coffee Day,125.74,Debit,UPI
+2026-07-11,Apollo Pharmacy,"Rs. 1,095.28",Debit,UPI
+2026-08-02,DMart,621.64,Debit,UPI
+2026-08-29,Swiggy,185.93,Debit,Card
+2026-09-19,Uber,265.11,Debit,Card
+2026-08-05,Blinkit,465.86,Debit,Card
+2026-10-07,Apollo Pharmacy,30.0,Debit,UPI
+2026-10-27,DMart,2398.8,Debit,UPI
+14/11/2026,Ola,189.77,Debit,Card
+2026-07-01,Petrol Pump,560.39,Debit,NetBanking
+2026-08-03,Blinkit,529.57,Debit,UPI
+2026-09-27,Ola,244.2,Debit,UPI
+2026-10-20,BigBasket,984.78,Debit,Card
+2026-08-22,Swiggy,,Debit,Card
+2026-09-12,Apollo Pharmacy,574.17,Debit,Card
+2026-09-18,Apollo Pharmacy,766.96,Debit,UPI
+2026-06-01,Salary Credit,95000.0,Credit,UPI
+2026-11-15,Uber,356.9,Debit,UPI
+2026-11-16,Uber,263.11,Debit,UPI
+2026-11-02,Cafe Coffee Day,213.62,Debit,UPI
+2026-10-29,DMart,1817.69,Debit,Card
+2026-10-10,DMart,1260.45,Debit,UPI
+2026-09-22,Petrol Pump,847.02,Debit,UPI
+2026-08-29,Uber,194.57,Debit,UPI
+2026-06-21,Car Loan EMI,8500.0,Debit,Card
+2026-11-08,Ola,163.47,Debit,UPI
+2026-07-24,Cafe Coffee Day,141.05,Debit,UPI
+2026-11-25,Amazon,3254.27,Debit,UPI
+2026-07-10,Gym Membership,1500.0,Debit,UPI
+2026-11-08,Uber,291.15,Debit,UPI
+2026-11-28,Swiggy,264.31,Debit,UPI
+2026-08-02,Blinkit,620.72,Debit,NetBanking
+2026-11-05,Spotify,119.0,Debit,UPI
+11/08/2026,Dominos Pizza,541.31,Debit,UPI
+2026-11-28,Uber,312.94,Debit,Card
+2026-09-02,Uber,52.7,Debit,UPI
+2026-11-08,Swiggy,280.35,Debit,Card
+2026-11-22,BookMyShow,491.74,Debit,UPI
+2026-11-12,Apollo Pharmacy,18400.0,Debit,UPI
+2026-09-05,Cafe Coffee Day,220.51,Debit,UPI
+2026-08-12,Petrol Pump,1453.98,Debit,Card
+2026-06-15,BigBasket,624.16,Debit,UPI
+2026-11-26,Apollo Pharmacy,620.98,Debit,UPI
+2026-10-05,Netflix,Rs. 649.00,Debit,UPI
+2026-11-05,Netflix,649.0,Debit,UPI
+2026-11-04,Myntra,724.78,Debit,UPI
+2026-10-10,Gym Membership,1500.0,Debit,UPI
+2026-06-07,Zomato,469.35,Debit,Card
+2026-08-18,Flipkart,3109.55,Debit,NetBanking
+2026-07-12,Amazon,594.75,Debit,NetBanking
+2026-06-21,Petrol Pump,1086.55,Debit,NetBanking
+2026-09-11,BookMyShow,30.0,Debit,UPI
+2026-07-16,Dominos Pizza,530.72,Debit,UPI
+2026-08-09,Amazon,30.0,Debit,Card
+2026-06-23,Cafe Coffee Day,104.32,Debit,UPI
+2026-11-01,Salary Credit,95000.0,Credit,UPI
+2026-11-01,Cafe Coffee Day,220.96,Debit,NetBanking
+2026-09-28,Uber,421.09,Debit,UPI
+2026-09-04,Uber,294.77,Debit,Card
+2026-08-05,Spotify,119.0,Debit,UPI
+2026-10-28,Apollo Pharmacy,1214.63,Debit,Cash
+2026-06-16,Uber,193.81,Debit,Card
+2026-10-17,Dominos Pizza,448.19,Debit,UPI
+2026-07-17,Amazon,1558.92,Debit,UPI
+2026-11-05,Swiggy,35.6,Debit,Card
+2026-11-01,ZOMATO  ,309.06,Debit,NetBanking
+2026-10-24,Ola,290.0,Debit,UPI
+2026-07-02,House Rent,15000.0,Debit,NetBanking
+2026-10-04,Zomato,134.44,Debit,UPI
+2026-06-14,Flipkart,1337.65,Debit,NetBanking
+2026-10-15,Airtel Broadband,999.0,Debit,UPI
+2026-07-12,Blinkit,233.94,Debit,UPI
+2026-07-05,Netflix,649.0,Debit,NetBanking
+2026-09-23,DMart,1288.2,Debit,UPI
+2026-06-26,Uber,295.69,Debit,UPI
+2026-09-26,Apollo Pharmacy,289.71,Debit,UPI
+2026-09-21,DMART  ,1373.74,Debit,Cash
+2026-11-01,Dominos Pizza,285.98,Debit,Cash
+2026-08-27,Dominos Pizza,316.78,Debit,Card
+2026-07-07,BigBasket,1151.55,Debit,UPI
+2026-07-30,Cafe Coffee Day,387.45,Debit,Card
+2026-10-17,DMart,982.46,Debit,Card
+2026-10-19,Amazon,53.03,Debit,UPI
+2026-10-26,Swiggy,392.53,Debit,UPI
+2026-08-21,Car Loan EMI,8500.0,Debit,UPI
+2026-06-07,Ola,209.74,Debit,UPI
+2026-06-10,Gym Membership,1500.0,Debit,UPI
+2026-08-01,Salary Credit,95000.0,Credit,NetBanking
+2026-08-16,Dominos Pizza,649.34,Debit,Card
+2026-08-18,Electricity Bill,980.0,Debit,UPI
+2026-08-06,Myntra,2147.65,Debit,UPI
+2026-09-27,Swiggy,175.64,Debit,NetBanking
+2026-10-18,Electricity Bill,1650.0,Debit,UPI
+2026-09-23,Myntra,Rs. 443.77,Debit,Card
+2026-11-05,Swiggy,35.6,Debit,Card
+2026-06-28,DMart,1305.1,Debit,UPI
+2026-09-18,Myntra,2094.79,Debit,UPI
+2026-06-02,Cafe Coffee Day,225.28,Debit,UPI
+2026-11-12,Zomato,30.0,Debit,UPI
+2026-07-11,Flipkart,2228.76,Debit,UPI
+2026-09-07,Zomato,368.09,Debit,Cash
+2026-10-30,BigBasket,1002.24,Debit,UPI
+2026-09-27,Metro Card,446.65,Debit,UPI
+2026-09-15,Airtel Broadband,999.0,Debit,UPI
+2026-09-19,Swiggy,290.12,Debit,Card
+2026-10-28,BigBasket,595.48,Debit,UPI
+2026-08-12,Dominos Pizza,671.39,Debit,UPI
+2026-11-08,Flipkart,1597.92,Debit,Card
+2026-08-23,Flipkart,1515.12,Debit,Cash
+2026-06-01,Myntra,1588.24,Debit,UPI
+2026-08-21,BigBasket,846.12,Debit,UPI
+2026-10-21,Car Loan EMI,8500.0,Debit,NetBanking
+2026-09-24,Swiggy,180.7,Debit,Card
+2026-11-20,Swiggy,336.91,Debit,UPI
+2026-09-10,Gym Membership,1500.0,Debit,Cash
+2026-09-27,Swiggy,200.6,Debit,NetBanking
+2026-09-20,Swiggy,241.84,Debit,UPI
+2026-06-05,NETFLIX  ,649.0,Debit,UPI
+2026-10-04,Blinkit,488.09,Debit,Card
+2026-06-01,Metro Card,512.78,Debit,UPI
+2026-07-13,Apollo Pharmacy,1022.24,Debit,Card
+2026-06-21,Myntra,2509.46,Debit,UPI
+2026-10-14,BookMyShow,685.76,Debit,Card
+2026-07-11,Myntra,1728.26,Debit,Card
+2026-06-15,BookMyShow,735.61,Debit,UPI
+2026-08-15,Airtel Broadband,999.0,Debit,UPI
+2026-09-24,Zomato,204.51,Debit,Card
+2026-06-24,Dominos Pizza,414.1,Debit,UPI
+2026-09-22,Myntra,1013.78,Debit,UPI
+2026-06-06,BookMyShow,803.18,Debit,UPI
+2026-07-14,Swiggy,90.83,Debit,UPI
+2026-08-17,BookMyShow,Rs. 199.12,Debit,NetBanking
+2026-08-11,Flipkart,"Rs. 1,872.03",Debit,UPI
+2026-08-21,Apollo Pharmacy,641.47,Debit,UPI
+2026-07-20,Dominos Pizza,186.34,Debit,UPI
+2026-08-31,Petrol Pump,1785.3,Debit,UPI
+2026-11-10,Gym Membership,1500.0,Debit,Card
+2026-11-22,DMart,249.15,Debit,NetBanking
+2026-09-13,Petrol Pump,1067.24,Debit,Card
+2026-06-20,Amazon,97.6,Debit,UPI
+2026-08-11,Myntra,1130.2,Debit,Cash
+2026-09-12,Myntra,2228.47,Debit,UPI
+2026-08-27,Ola,86.75,Debit,Card
+2026-09-06,Ola,204.66,Debit,Card
+2026-09-21,Apollo Pharmacy,253.1,Debit,UPI
+2026-10-10,Metro Card,454.12,Debit,UPI
+2026-09-12,Petrol Pump,1400.5,Debit,Cash
+2026-06-15,Airtel Broadband,999.0,Debit,UPI
+2026-11-22,DMart,1644.46,Debit,Card
+2026-09-01,Dominos Pizza,323.15,Debit,NetBanking
+2026-11-16,Blinkit,Rs. 402.10,Debit,UPI
+2026-09-14,DMart,1275.72,Debit,NetBanking
